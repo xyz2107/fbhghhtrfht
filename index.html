@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>ZIU</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="logo">ZIU</div>
+  <div class="menu">
+    <span class="active">WYNIKI</span>
+    <a href="#" onclick="showPopup()">DEKLARACJA</a>
+    <a href="#" onclick="showPopup()">KONTO</a>
+    <a href="#" onclick="showPopup()">OPŁATA</a>
+  </div>
+  <div class="user">JAKKON243</div>
+</nav>
+
+<div class="container">
+  <h1>Egzamin ósmoklasisty</h1>
+
+  <div class="result">Język polski <span>53%</span></div>
+  <div class="result">Matematyka <span>28%</span></div>
+  <div class="result">Język angielski <span>40%</span></div>
+</div>
+
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <p>W dniu publikacji wyników część strony jest nie funkcjonalna.</p>
+    <button onclick="closePopup()">OK</button>
+  </div>
+</div>
+
+<script>
+function showPopup() {
+  document.getElementById("popup").style.display = "flex";
+}
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
